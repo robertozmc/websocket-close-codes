@@ -5,7 +5,7 @@
 
 **TypeScript library for WebSocket connection close codes** based on [RFC 6455](https://www.rfc-editor.org/rfc/rfc6455.html#section-7.4) and [MDN Close Event](https://developer.mozilla.org/en-US/docs/Web/API/CloseEvent/code).
 
-This package provides a strongly-typed `enum` for standard WebSocket close codes, making your WebSocket handling code more readable and less prone to magic number errors.
+This package provides a strongly-typed `enum` for standard WebSocket close codes, making your WebSocket handling code more readable and less prone to magic number errors, whether you're handling connections on a WebSocket server or interpreting close events in a client app.
 
 <!--
 AGENT INSTRUCTIONS
