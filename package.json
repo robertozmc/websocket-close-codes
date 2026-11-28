@@ -16,7 +16,12 @@
   },
   "keywords": [
     "websocket",
-    "code",
+    "websocket-close-codes",
+    "close-code",
+    "closeevent",
+    "ws",
+    "typescript",
+    "enum",
     "rfc6455"
   ],
   "author": "Robert Kłódka <roberto.zmc@gmail.com>",

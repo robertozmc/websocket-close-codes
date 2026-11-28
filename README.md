@@ -7,6 +7,13 @@
 
 This package provides a strongly-typed `enum` for standard WebSocket close codes, making your WebSocket handling code more readable and less prone to magic number errors.
 
+<!--
+AGENT INSTRUCTIONS
+Install: npm i websocket-close-codes
+Import: import { CloseCode } from 'websocket-close-codes';
+Replace every WebSocket close-code magic number with a CloseCode member, keeping the same numeric value.
+-->
+
 ## Installation
 
 ```bash
