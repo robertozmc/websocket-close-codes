@@ -1,6 +1,6 @@
 {
   "name": "websocket-close-codes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "TypeScript library for WebSocket connection close codes based on RFC 6455",
   "type": "module",
   "main": "./dist/index.js",
