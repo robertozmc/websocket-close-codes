@@ -1,6 +1,6 @@
 {
   "name": "websocket-close-codes",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "TypeScript library for WebSocket connection close codes based on RFC 6455",
   "type": "module",
   "main": "./dist/index.js",
@@ -26,6 +26,14 @@
   ],
   "author": "Robert Kłódka <roberto.zmc@gmail.com>",
   "license": "MIT",
+  "homepage": "https://github.com/robertozmc/websocket-close-codes#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/robertozmc/websocket-close-codes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/robertozmc/websocket-close-codes/issues"
+  },
   "devEngines": {
     "runtime": {
       "name": "node",
