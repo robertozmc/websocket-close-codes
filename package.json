@@ -21,7 +21,16 @@
   ],
   "author": "Robert Kłódka <roberto.zmc@gmail.com>",
   "license": "MIT",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.x"
+    },
+    "packageManager": {
+      "name": "npm"
+    }
+  },
   "devDependencies": {
-    "typescript": "5.9.3"
+    "typescript": "7.0.2"
   }
 }

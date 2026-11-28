@@ -64,6 +64,18 @@ The `CloseCode` enum includes standard codes defined in RFC 6455:
 | 1014 | `BAD_GATEWAY`                | The server was acting as a gateway or proxy and received an invalid response from the upstream server. This is similar to 502 HTTP Status Code.                                                                                                                                                                                                                                                                                         |
 | 1015 | `TLS_HANDSHAKE`              | Reserved value and MUST NOT be set as a status code in a Close control frame by an endpoint. It is designated for use in applications expecting a status code to indicate that the connection was closed due to a failure to perform a TLS handshake (e.g., the server certificate can't be verified).                                                                                                                                  |
 
+## Development
+
+Requirements: [mise](https://mise.jdx.dev/).
+
+After cloning, run:
+
+```bash
+mise run setup
+```
+
+It installs the toolchain and dependencies, and builds the package.
+
 ## License
 
 MIT © Robert Kłódka
